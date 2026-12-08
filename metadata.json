@@ -1,0 +1,6 @@
+{
+  "name": "NEO Sign In",
+  "description": "Mobile-first NEO authentication interface with sign in, registration, password recovery, and privacy agreement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

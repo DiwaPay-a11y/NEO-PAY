@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-neo-bg: #f6f9fb;
+  --color-neo-green: #0e8354;
+  --color-neo-green-hover: #0b6e46;
+  --color-neo-border: #e5eaee;
+  --color-neo-muted: #9aa3ad;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f9fb;
+    color: #161c24;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
